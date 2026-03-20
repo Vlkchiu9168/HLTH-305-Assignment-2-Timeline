@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Canadian Health Policy: A Historical Timeline</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* Warm editorial palette */
+    --bg: #F6F1EB;
+    --bg-warm: #EDE6DC;
+    --surface: #FFFFFF;
+    --surface-hover: #FBF8F4;
+    --text: #2C2420;
+    --text-muted: #6B5E54;
+    --text-dim: #9C8E82;
+    --border: rgba(44,36,32,0.1);
+    --border-strong: rgba(44,36,32,0.18);
+    --timeline-line: rgba(44,36,32,0.12);
+    --rule: #C8BAA8;
+
+    /* Archival track colours - muted, historically grounded */
+    --accent-health: #1B4F72;
+    --accent-health-bg: rgba(27,79,114,0.07);
+    --accent-health-border: rgba(27,79,114,0.25);
+    --accent-federal: #B8860B;
+    --accent-federal-bg: rgba(184,134,11,0.07);
+    --accent-federal-border: rgba(184,134,11,0.25);
+    --accent-welfare: #2E6B4F;
+    --accent-welfare-bg: rgba(46,107,79,0.07);
+    --accent-welfare-border: rgba(46,107,79,0.25);
+    --accent-reform: #7B3B5E;
+    --accent-reform-bg: rgba(123,59,94,0.07);
+    --accent-reform-border: rgba(123,59,94,0.25);
+    --accent-pubhealth: #8B4513;
+    --accent-pubhealth-bg: rgba(139,69,19,0.07);
+    --accent-pubhealth-border: rgba(139,69,19,0.25);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Lora', Georgia, serif;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Paper grain texture overlay */
+  body::after {
+    content: '';
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.025;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size: 200px 200px;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 24px;
+    position: relative;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background:
+      radial-gradient(ellipse at 50% 40%, rgba(184,134,11,0.04) 0%, transparent 60%),
+      radial-gradient(ellipse at 30% 70%, rgba(27,79,114,0.03) 0%, transparent 50%);
+    pointer-events: none;
+  }
+
+  .hero-label {
+    font-family: 'Lora', serif;
+    font-weight: 500;
+    font-size: 0.75rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--accent-federal);
+    margin-bottom: 28px;
+    position: relative;
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: clamp(2.6rem, 6vw, 4.8rem);
+    line-height: 1.08;
+    max-width: 750px;
+    position: relative;
+    margin-bottom: 24px;
+    color: var(--text);
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--accent-health);
+  }
+
+  .hero-sub {
+    font-family: 'Lora', serif;
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    max-width: 540px;
+    position: relative;
+    margin-bottom: 48px;
+    font-weight: 400;
+    font-style: italic;
+    line-height: 1.8;
+  }
+
+  .hero-meta {
+    font-size: 0.78rem;
+    color: var(--text-dim);
+    position: relative;
+    letter-spacing: 0.05em;
+  }
+
+  /* Decorative rule under hero */
+  .hero::after {
+    content: '§';
+    position: absolute;
+    bottom: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: var(--rule);
+    background: var(--bg);
+    padding: 0 16px;
+    z-index: 2;
+  }
+
+  /* ── READING GUIDE ── */
+  .legend-section {
+    padding: 32px 24px 48px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+
+  .legend-desc {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    text-align: center;
+    max-width: 620px;
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: 400;
+    line-height: 1.7;
+  }
+
+  /* ── ERA SECTIONS ── */
+  .era-section {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 24px 72px;
+  }
+
+  .era-header {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--rule);
+  }
+
+  .era-dates {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: 1.8rem;
+    white-space: nowrap;
+    color: var(--text);
+  }
+
+  .era-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    font-weight: 400;
+    color: var(--text-muted);
+    font-style: italic;
+  }
+
+  .era-context {
+    font-size: 0.92rem;
+    color: var(--text-muted);
+    margin-bottom: 32px;
+    max-width: 720px;
+    line-height: 1.8;
+    font-weight: 400;
+    text-align: justify;
+  }
+
+  /* ── TIMELINE ENTRIES ── */
+  .timeline-container {
+    position: relative;
+    padding-left: 32px;
+  }
+
+  .timeline-container::before {
+    content: '';
+    position: absolute;
+    left: 7px;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: var(--timeline-line);
+  }
+
+  .tl-entry {
+    position: relative;
+    margin-bottom: 22px;
+    padding-left: 20px;
+    animation: fadeSlideIn 0.4s ease both;
+  }
+
+  .tl-entry::before {
+    content: '';
+    position: absolute;
+    left: -28px;
+    top: 18px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    border: 2px solid;
+    background: var(--bg);
+    z-index: 2;
+  }
+
+  .tl-entry[data-track="health"]::before { border-color: var(--accent-health); }
+  .tl-entry[data-track="federal"]::before { border-color: var(--accent-federal); }
+  .tl-entry[data-track="welfare"]::before { border-color: var(--accent-welfare); }
+  .tl-entry[data-track="reform"]::before { border-color: var(--accent-reform); }
+  .tl-entry[data-track="pubhealth"]::before { border-color: var(--accent-pubhealth); }
+
+  .tl-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 20px 24px;
+    transition: box-shadow 0.25s, transform 0.25s;
+    cursor: default;
+    box-shadow: 0 1px 3px rgba(44,36,32,0.04);
+  }
+
+  .tl-card:hover {
+    box-shadow: 0 4px 16px rgba(44,36,32,0.08);
+    transform: translateY(-1px);
+  }
+
+  .tl-entry[data-track="health"] .tl-card { border-left: 3px solid var(--accent-health); }
+  .tl-entry[data-track="federal"] .tl-card { border-left: 3px solid var(--accent-federal); }
+  .tl-entry[data-track="welfare"] .tl-card { border-left: 3px solid var(--accent-welfare); }
+  .tl-entry[data-track="reform"] .tl-card { border-left: 3px solid var(--accent-reform); }
+  .tl-entry[data-track="pubhealth"] .tl-card { border-left: 3px solid var(--accent-pubhealth); }
+
+  .tl-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+
+  .tl-year {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--text);
+  }
+
+  .tl-tag {
+    font-family: 'Lora', serif;
+    font-size: 0.62rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    padding: 2px 9px;
+    border-radius: 3px;
+    border: 1px solid;
+  }
+
+  .tl-entry[data-track="health"] .tl-tag { background: var(--accent-health-bg); color: var(--accent-health); border-color: var(--accent-health-border); }
+  .tl-entry[data-track="federal"] .tl-tag { background: var(--accent-federal-bg); color: var(--accent-federal); border-color: var(--accent-federal-border); }
+  .tl-entry[data-track="welfare"] .tl-tag { background: var(--accent-welfare-bg); color: var(--accent-welfare); border-color: var(--accent-welfare-border); }
+  .tl-entry[data-track="reform"] .tl-tag { background: var(--accent-reform-bg); color: var(--accent-reform); border-color: var(--accent-reform-border); }
+  .tl-entry[data-track="pubhealth"] .tl-tag { background: var(--accent-pubhealth-bg); color: var(--accent-pubhealth); border-color: var(--accent-pubhealth-border); }
+
+  .tl-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 6px;
+    line-height: 1.35;
+    color: var(--text);
+  }
+
+  .tl-body {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    line-height: 1.75;
+    font-weight: 400;
+    text-align: justify;
+  }
+
+  .tl-body strong {
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  /* ── CONNECTOR CALLOUTS ── */
+  .connector {
+    background: var(--accent-federal-bg);
+    border-left: 2px solid var(--rule);
+    border-radius: 0 4px 4px 0;
+    padding: 16px 22px;
+    margin: 14px 0 22px 20px;
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    font-style: italic;
+    line-height: 1.7;
+    text-align: justify;
+  }
+
+  .connector::before {
+    content: 'Connection  ';
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 0.72rem;
+    color: var(--accent-federal);
+    font-style: normal;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  /* ── KEY TENSIONS SECTION ── */
+  .tensions-section {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 48px 24px 100px;
+  }
+
+  .tensions-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 900;
+    margin-bottom: 8px;
+    text-align: center;
+    color: var(--text);
+  }
+
+  .tensions-sub {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    text-align: center;
+    margin-bottom: 36px;
+    font-weight: 400;
+    font-style: italic;
+  }
+
+  .tensions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+  }
+
+  .tension-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 24px;
+    box-shadow: 0 1px 3px rgba(44,36,32,0.04);
+    transition: box-shadow 0.25s, transform 0.25s;
+  }
+
+  .tension-card:hover {
+    box-shadow: 0 4px 16px rgba(44,36,32,0.08);
+    transform: translateY(-1px);
+  }
+
+  .tension-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 0.98rem;
+    margin-bottom: 8px;
+    color: var(--text);
+  }
+
+  .tension-card p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+    font-weight: 400;
+    text-align: justify;
+  }
+
+  /* ── ERA ILLUSTRATIONS ── */
+  .era-illustration {
+    display: block;
+    margin: 24px auto 28px;
+    max-height: 120px;
+    opacity: 0.55;
+    filter: sepia(0.15);
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    text-align: center;
+    padding: 40px 24px;
+    font-size: 0.75rem;
+    color: var(--text-dim);
+    border-top: 2px solid var(--rule);
+    max-width: 860px;
+    margin: 0 auto;
+    font-style: italic;
+    letter-spacing: 0.02em;
+  }
+
+  /* ── SCROLL REVEAL ANIMATIONS ── */
+  @keyframes fadeSlideIn {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .tl-entry {
+    opacity: 0;
+    transform: translateY(14px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+  }
+
+  .tl-entry.revealed {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .connector {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.5s ease 0.1s, transform 0.5s ease 0.1s;
+  }
+
+  .connector.revealed {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── FILTER BAR (merged with legend) ── */
+  .filter-bar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(246,241,235,0.95);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border-strong);
+    padding: 12px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .filter-label {
+    font-family: 'Lora', serif;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+  }
+
+  .filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .filter-btn {
+    font-family: 'Lora', serif;
+    font-size: 0.76rem;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 4px;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--text-dim);
+    cursor: pointer;
+    transition: all 0.2s;
+    letter-spacing: 0.02em;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+
+  .filter-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    opacity: 0.5;
+    transition: opacity 0.2s;
+  }
+
+  .filter-btn:hover { background: var(--surface); color: var(--text-muted); border-color: var(--border-strong); }
+  .filter-btn:hover .filter-dot { opacity: 0.8; }
+  .filter-btn.active { background: var(--surface); color: var(--text); border-color: var(--border-strong); box-shadow: 0 1px 3px rgba(44,36,32,0.06); }
+  .filter-btn.active .filter-dot { opacity: 1; }
+
+  .filter-btn[data-filter="health"].active { border-color: var(--accent-health); color: var(--accent-health); }
+  .filter-btn[data-filter="federal"].active { border-color: var(--accent-federal); color: var(--accent-federal); }
+  .filter-btn[data-filter="welfare"].active { border-color: var(--accent-welfare); color: var(--accent-welfare); }
+  .filter-btn[data-filter="reform"].active { border-color: var(--accent-reform); color: var(--accent-reform); }
+  .filter-btn[data-filter="pubhealth"].active { border-color: var(--accent-pubhealth); color: var(--accent-pubhealth); }
+
+  .tl-entry.hidden {
+    opacity: 0;
+    max-height: 0;
+    margin-bottom: 0;
+    padding: 0;
+    overflow: hidden;
+    pointer-events: none;
+    transition: opacity 0.3s ease, max-height 0.4s ease 0.05s, margin-bottom 0.4s ease 0.05s;
+  }
+
+  .tl-entry:not(.hidden) {
+    max-height: 600px;
+    transition: opacity 0.4s ease 0.1s, max-height 0.4s ease;
+  }
+
+  .connector.filter-hidden {
+    opacity: 0;
+    max-height: 0;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    pointer-events: none;
+    transition: opacity 0.3s ease, max-height 0.3s ease;
+  }
+
+  .connector:not(.filter-hidden) {
+    max-height: 300px;
+    transition: opacity 0.4s ease 0.1s, max-height 0.4s ease;
+  }
+
+  /* ── ERA INDICATOR ── */
+  .era-indicator {
+    font-family: 'Lora', serif;
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    white-space: nowrap;
+  }
+
+  .era-indicator.visible {
+    opacity: 1;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 640px) {
+    .era-header { flex-direction: column; gap: 4px; }
+    .filter-buttons { gap: 5px; }
+    .filter-bar { padding: 8px 16px; gap: 5px; }
+    .filter-btn { font-size: 0.7rem; padding: 5px 10px; }
+    .filter-dot { width: 6px; height: 6px; }
+    .filter-label { font-size: 0.58rem; }
+    .era-indicator { font-size: 0.55rem; }
+    .hero h1 { font-size: 2.2rem; }
+    .era-illustration { max-height: 90px; }
+  }
+
+  /* Print styles */
+  @media print {
+    .filter-bar { display: none; }
+    .hero { min-height: auto; padding: 40px 24px; }
+    .hero::after { display: none; }
+    body::after { display: none; }
+    body { background: #fff; }
+    .tl-card { box-shadow: none; border: 1px solid #ddd; }
+    .tl-entry { opacity: 1 !important; transform: none !important; max-height: none !important; }
+    .tl-entry.hidden { display: block; opacity: 1 !important; max-height: none !important; margin-bottom: 22px !important; padding-left: 20px !important; overflow: visible !important; }
+    .connector.filter-hidden { display: block; opacity: 1 !important; max-height: none !important; margin: 14px 0 22px 20px !important; padding: 16px 22px !important; overflow: visible !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero">
+  <div class="hero-label">HLTH 305 · Fundamentals of Health Policy</div>
+  <h1>The Making of <em>Medicare</em></h1>
+  <p class="hero-sub">A layered historical timeline of Canadian health policy, from Confederation to contemporary debates over privatization, federalism, and the welfare state.</p>
+  <p class="hero-meta">Interactive timeline · Scroll to explore · Filter by theme</p>
+</section>
+
+<!-- ═══════════ STICKY FILTER / LEGEND ═══════════ -->
+<nav class="filter-bar">
+    <div style="display:flex; align-items:center; justify-content:space-between; width:100%; max-width:820px;">
+      <span class="filter-label">Filter by Theme</span>
+      <span class="era-indicator" id="era-indicator"></span>
+    </div>
+    <div class="filter-buttons">
+      <button class="filter-btn track-btn active" data-filter="all">All Tracks</button>
+      <button class="filter-btn track-btn" data-filter="health"><span class="filter-dot" style="background:var(--accent-health)"></span>Healthcare System</button>
+      <button class="filter-btn track-btn" data-filter="federal"><span class="filter-dot" style="background:var(--accent-federal)"></span>Federalism &amp; Transfers</button>
+      <button class="filter-btn track-btn" data-filter="welfare"><span class="filter-dot" style="background:var(--accent-welfare)"></span>Welfare State &amp; Economy</button>
+      <button class="filter-btn track-btn" data-filter="reform"><span class="filter-dot" style="background:var(--accent-reform)"></span>Reform Reports &amp; Debates</button>
+      <button class="filter-btn track-btn" data-filter="pubhealth"><span class="filter-dot" style="background:var(--accent-pubhealth)"></span>Public Health &amp; Promotion</button>
+    </div>
+</nav>
+
+<!-- ═══════════ READING GUIDE ═══════════ -->
+<section class="legend-section">
+  <p class="legend-desc">Events are organized chronologically and colour-coded by theme. Multiple tracks run in parallel to show how healthcare milestones, fiscal arrangements, welfare state shifts, and reform debates overlap and interact across time. <strong>Use the filter above to isolate a single track.</strong></p>
+</section>
+
+<!-- ═══════════ ERA 1: FOUNDATIONS ═══════════ -->
+<section class="era-section" id="era-1">
+  <div class="era-header">
+    <span class="era-dates">1867 - 1947</span>
+    <span class="era-name">Constitutional Foundations &amp; Early Stirrings</span>
+  </div>
+  <p class="era-context">Canada's Constitution divided powers between federal and provincial governments in ways that left health care in a constitutional grey zone. Political interest in public health insurance surfaced as early as 1919, when Mackenzie King pledged it in the Liberal platform, but no legislation followed, establishing a pattern of federal rhetorical support without political will. The Great Depression of the 1930s then created a collective sense that citizens could "look after each other," planting the seeds of the postwar social safety net. Yet decades passed without federal action on health insurance, until Saskatchewan's CCF government broke through with the first universal hospital plan in North America.</p>
+
+  <svg class="era-illustration" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" stroke="#5C4A3A" stroke-width="1.2" stroke-linecap="round">
+      <!-- Parliament tower -->
+      <line x1="100" y1="8" x2="100" y2="18"/>
+      <polygon points="94,18 106,18 108,28 92,28" fill="#5C4A3A" opacity="0.2"/>
+      <rect x="88" y="28" width="24" height="42" fill="#5C4A3A" opacity="0.12" stroke="#5C4A3A"/>
+      <line x1="95" y1="38" x2="95" y2="48"/>
+      <line x1="100" y1="35" x2="100" y2="48"/>
+      <line x1="105" y1="38" x2="105" y2="48"/>
+      <!-- Base building -->
+      <rect x="58" y="70" width="84" height="22" fill="#5C4A3A" opacity="0.08" stroke="#5C4A3A"/>
+      <line x1="88" y1="70" x2="88" y2="92"/>
+      <line x1="112" y1="70" x2="112" y2="92"/>
+      <!-- Arched windows -->
+      <path d="M68,78 Q72,74 76,78" />
+      <path d="M120,78 Q124,74 128,78" />
+      <!-- Ground line -->
+      <line x1="40" y1="92" x2="160" y2="92" stroke-width="0.8"/>
+      <!-- Small 1867 -->
+      <text x="100" y="99" text-anchor="middle" font-family="Lora,serif" font-size="5" fill="#5C4A3A" opacity="0.5" stroke="none">Confederation, 1867</text>
+    </g>
+  </svg>
+
+  <div class="timeline-container">
+
+    <div class="tl-entry" data-track="federal">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1867</span>
+          <span class="tl-tag">Federalism</span>
+        </div>
+        <div class="tl-title">British North America Act (Constitution Act)</div>
+        <div class="tl-body">Sections 91 and 92 divided federal and provincial powers, but <strong>neither level received exclusive responsibility for health care</strong>. This constitutional ambiguity would fuel intergovernmental tension for over a century, with provincial jurisdiction over hospitals becoming the basis for provincial control of health services.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="federal">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1867 onward</span>
+          <span class="tl-tag">Federalism</span>
+        </div>
+        <div class="tl-title">Federal Responsibility for Indigenous Health</div>
+        <div class="tl-body">Under Section 91(24), the federal government assumed responsibility for "Indians, and Lands reserved for the Indians," creating a <strong>distinct and parallel track</strong> in Canadian health policy. The federal government provides home care to First Nations on reserves and Inuit in certain communities, separate from provincial systems. This jurisdictional split has contributed to chronic gaps, underfunding, and fragmented care, with colonial structures remaining a critical context for understanding health inequities.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="health">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1870s-1996</span>
+          <span class="tl-tag">Healthcare</span>
+        </div>
+        <div class="tl-title">Indian Residential Schools &amp; Health Consequences</div>
+        <div class="tl-body">For over a century, federally funded residential schools forcibly removed Indigenous children from their families. The health consequences were catastrophic: <strong>malnutrition, disease, physical and sexual abuse, and death</strong>. Tuberculosis was rampant and often untreated. These institutions produced intergenerational trauma that continues to shape Indigenous health outcomes today, a legacy inseparable from the structural inequities embedded in Canada's parallel health systems.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="federal">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1940</span>
+          <span class="tl-tag">Federalism</span>
+        </div>
+        <div class="tl-title">Constitutional Amendment: Unemployment Insurance Transferred to Ottawa</div>
+        <div class="tl-body">A formal constitutional amendment gave the federal government exclusive jurisdiction over <strong>unemployment insurance</strong>, one of only a handful of such transfers in Canadian history. The amendment demonstrated that the Constitution <em>could</em> be changed to enable national social programs, making the absence of any equivalent move on health care all the more telling. Health remained in the constitutional grey zone, and federal involvement would depend on the spending power rather than formal jurisdiction.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="health">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1947</span>
+          <span class="tl-tag">Healthcare</span>
+        </div>
+        <div class="tl-title">Saskatchewan: First Universal Hospital Plan</div>
+        <div class="tl-body">Premier <strong>Tommy Douglas</strong> and the CCF government established the first universal hospital health care plan in Canada and in North America. Hospitals and doctors received regular remuneration and unpaid bills dropped. This provincial breakthrough became the template for the entire country.</div>
+      </div>
+    </div>
+
+    <div class="connector">Saskatchewan's 1947 plan demonstrated that universal public insurance was viable, but national action required federal-provincial cooperation, which would depend on the shifting dynamics of Canadian federalism. Meanwhile, the constitutional assignment of federal responsibility for Indigenous peoples created a separate, parallel system that would remain chronically underfunded and fragmented.</div>
+
+  </div>
+</section>
+
+<!-- ═══════════ ERA 2: BUILDING MEDICARE ═══════════ -->
+<section class="era-section" id="era-2">
+  <div class="era-header">
+    <span class="era-dates">1950s - 1966</span>
+    <span class="era-name">Building the National Medicare System</span>
+  </div>
+  <p class="era-context">Postwar Keynesian economics provided the intellectual justification for state intervention, while improved federal-provincial relations created the political conditions. In just two decades, Canada moved from a single provincial experiment to a national Medicare program, but not without fierce resistance from organized medicine.</p>
+
+  <svg class="era-illustration" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" stroke="#5C4A3A" stroke-width="1.2" stroke-linecap="round">
+      <!-- Medical cross -->
+      <rect x="86" y="20" width="28" height="60" rx="2" fill="#5C4A3A" opacity="0.08" stroke="#5C4A3A"/>
+      <rect x="70" y="36" width="60" height="28" rx="2" fill="#5C4A3A" opacity="0.08" stroke="#5C4A3A"/>
+      <!-- Heart in centre -->
+      <path d="M96,48 C96,44 92,42 92,46 C92,48 96,53 96,53 C96,53 100,48 100,46 C100,42 96,44 96,48Z" fill="#5C4A3A" opacity="0.3" stroke="none"/>
+      <!-- Maple leaf accents -->
+      <path d="M52,65 L55,58 L53,58 L56,52 L54,52 L57,46 L60,52 L58,52 L61,58 L59,58 L62,65Z" fill="#5C4A3A" opacity="0.15" stroke="#5C4A3A" stroke-width="0.6"/>
+      <path d="M138,65 L141,58 L139,58 L142,52 L140,52 L143,46 L146,52 L144,52 L147,58 L145,58 L148,65Z" fill="#5C4A3A" opacity="0.15" stroke="#5C4A3A" stroke-width="0.6"/>
+      <!-- Label -->
+      <text x="100" y="96" text-anchor="middle" font-family="Lora,serif" font-size="5" fill="#5C4A3A" opacity="0.5" stroke="none">Building Medicare, 1947 - 1966</text>
+    </g>
+  </svg>
+
+  <div class="timeline-container">
+
+    <div class="tl-entry" data-track="welfare">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">Postwar Era</span>
+          <span class="tl-tag">Welfare State</span>
+        </div>
+        <div class="tl-title">Rise of the Keynesian Welfare State</div>
+        <div class="tl-body">The <strong>Keynesian welfare state</strong> held that government should intervene in the economy to regulate unemployment and socialize costs of production. Canada developed a <strong>liberal welfare state</strong>: residual, means-tested, with limited poverty reduction, distinct from the comprehensive social democratic model (Sweden) or the class-based conservative model (Bismarck's Germany). The wartime and postwar programs already noted, including UI and <strong>Family Allowances (1944)</strong>, laid the groundwork, and this Keynesian consensus provided the intellectual foundation for universal hospital insurance and Medicare in the decades that followed.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="health">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1957</span>
+          <span class="tl-tag">Healthcare</span>
+        </div>
+        <div class="tl-title">Hospital Insurance &amp; Diagnostic Services Act</div>
+        <div class="tl-body">More cooperative federal-provincial relations in the 1950s created the political conditions for national social programs. Federal Minister of Health Paul Martin Sr. introduced national hospital insurance through cost-shared arrangements. The medical profession, insurance companies, and business opposed it, but the program established the first national cost-sharing arrangement, with Ottawa paying <strong>50% of provincial hospital costs</strong>.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="health">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1960-1962</span>
+          <span class="tl-tag">Healthcare</span>
+        </div>
+        <div class="tl-title">Saskatchewan Medicare &amp; Doctors' Strike</div>
+        <div class="tl-body">In 1960, the Canadian Medical Association formally opposed public medical insurance, signalling deep professional resistance. Two years later, Premier <strong>Woodrow Lloyd</strong> (who succeeded Douglas after the CCF merged into the NDP) introduced the first public coverage for physicians' services in Saskatchewan. <strong>Doctors walked out in protest</strong>; the strike collapsed after three weeks. The <strong>Saskatoon Agreement</strong> allowed doctors to charge patients above negotiated fees (extra-billing) and preserved private fee-for-service practice, a compromise that would become a fault line in Canadian health policy for decades.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="reform">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1964</span>
+          <span class="tl-tag">Reform</span>
+        </div>
+        <div class="tl-title">Royal Commission on Health Services (Hall Commission)</div>
+        <div class="tl-body">Justice <strong>Emmett Hall</strong> led the Royal Commission, recommending a national, comprehensive, universal health insurance program. Both Hall and Douglas envisioned broadening coverage to dental care, home care, and other services, what Douglas called "Phase 2" of Medicare.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="health">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1966</span>
+          <span class="tl-tag">Healthcare</span>
+        </div>
+        <div class="tl-title">Medical Care Act - National Medicare Created</div>
+        <div class="tl-body">Parliament created national Medicare with Ottawa paying <strong>50% of provincial health costs</strong>. Saskatchewan's model became the template. The legislation placed physicians at the centre as gatekeepers, ensuring their support but shaping and constraining the system's structure for decades.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="federal">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1966</span>
+          <span class="tl-tag">Federalism</span>
+        </div>
+        <div class="tl-title">Canada Assistance Plan (CAP)</div>
+        <div class="tl-body">CAP created a cost-sharing arrangement for social assistance, with conditions preventing provinces from requiring residency periods for eligibility. Alongside hospital insurance and Medicare, this represented the <strong>high-water mark</strong> of cooperative federal-provincial social policy in the Keynesian era.</div>
+      </div>
+    </div>
+
+    <div class="connector">By 1966, Canada had built the architecture of universal health insurance through federal-provincial cost-sharing. But almost immediately, the foundations began shifting in opposite directions: the federal government started retreating from its fiscal commitments, while a new body of research was revealing that health itself was shaped by forces far beyond the hospital system Medicare had just created. Tommy Douglas's "Phase 2," reforming delivery toward prevention, would not be meaningfully addressed for decades.</div>
+
+  </div>
+</section>
+
+<!-- ═══════════ ERA 3: FISCAL SHIFT & PUBLIC HEALTH ═══════════ -->
+<section class="era-section" id="era-3">
+  <div class="era-header">
+    <span class="era-dates">1974 - 1986</span>
+    <span class="era-name">The Fiscal Pivot, Public Health Turn &amp; Extra-Billing Crisis</span>
+  </div>
+  <p class="era-context">The 1970s brought a fundamental shift: the federal government moved away from 50:50 cost-sharing toward block funding, transferring financial risk to provinces. Simultaneously, landmark reports reconceived health beyond hospitals and doctors, while physicians' extra-billing threatened the principle of universal accessibility.</p>
+
+  <svg class="era-illustration" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" stroke="#5C4A3A" stroke-width="1.2" stroke-linecap="round">
+      <!-- Document/scroll -->
+      <rect x="72" y="14" width="56" height="72" rx="3" fill="#5C4A3A" opacity="0.07" stroke="#5C4A3A"/>
+      <!-- Text lines on document -->
+      <line x1="82" y1="28" x2="118" y2="28" stroke-width="0.7" opacity="0.4"/>
+      <line x1="82" y1="35" x2="114" y2="35" stroke-width="0.7" opacity="0.4"/>
+      <line x1="82" y1="42" x2="116" y2="42" stroke-width="0.7" opacity="0.4"/>
+      <line x1="82" y1="49" x2="108" y2="49" stroke-width="0.7" opacity="0.4"/>
+      <line x1="82" y1="56" x2="112" y2="56" stroke-width="0.7" opacity="0.4"/>
+      <line x1="82" y1="63" x2="106" y2="63" stroke-width="0.7" opacity="0.4"/>
+      <!-- Quill pen -->
+      <path d="M134,18 Q138,30 132,60 L130,56 Q135,28 132,20Z" fill="#5C4A3A" opacity="0.2" stroke="#5C4A3A" stroke-width="0.6"/>
+      <line x1="132" y1="60" x2="126" y2="78" stroke-width="0.8"/>
+      <!-- Seal/stamp -->
+      <circle cx="105" cy="75" r="6" fill="#5C4A3A" opacity="0.12" stroke="#5C4A3A" stroke-width="0.8"/>
+      <!-- Label -->
+      <text x="100" y="98" text-anchor="middle" font-family="Lora,serif" font-size="5" fill="#5C4A3A" opacity="0.5" stroke="none">Landmark Reports, 1974 - 1986</text>
+    </g>
+  </svg>
+
+  <div class="timeline-container">
+
+    <div class="tl-entry" data-track="pubhealth">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1974</span>
+          <span class="tl-tag">Public Health</span>
+        </div>
+        <div class="tl-title">The Lalonde Report - <em>A New Perspective on the Health of Canadians</em></div>
+        <div class="tl-body">Federal Health Minister Marc Lalonde argued that human biology, environment, lifestyle, and healthcare organization all determine health - not just the healthcare system. This <strong>"health field concept"</strong> was revolutionary: factors outside hospitals and clinics mattered more to population health than medical treatment. The report became internationally influential and laid groundwork for the health promotion movement. However, its emphasis on lifestyle was later criticized for enabling <strong>victim-blaming</strong>, framing health as a matter of individual choices while obscuring the structural conditions (income, housing, employment) that constrain those choices. This tension between individual behaviour and structural determinants would become a defining fault line in public health policy.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="federal">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1977</span>
+          <span class="tl-tag">Federalism</span>
+        </div>
+        <div class="tl-title">Established Programs Financing (EPF) - Block Funding Replaces Cost-Sharing</div>
+        <div class="tl-body">The Trudeau Liberals replaced 50:50 cost-sharing with <strong>block funding</strong>. The federal government gained spending predictability, but provinces bore greater financial risk. The change weakened Ottawa's leverage to enforce national standards and began a long trend of declining federal commitment to healthcare funding.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="pubhealth">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1978</span>
+          <span class="tl-tag">Public Health</span>
+        </div>
+        <div class="tl-title">Alma-Ata Declaration - "Health for All"</div>
+        <div class="tl-body">The WHO declared <strong>primary health care</strong> the key to "Health for All by the Year 2000," defining health as a fundamental human right and declaring health inequalities between countries politically, socially, and economically unacceptable. Where Lalonde's report had been criticized for overemphasizing individual lifestyle, Alma-Ata shifted the emphasis toward systemic and structural conditions: primary care, community participation, and intersectoral action, bridging toward the Ottawa Charter's health promotion framework.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="health">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1979</span>
+          <span class="tl-tag">Healthcare</span>
+        </div>
+        <div class="tl-title">Hall Review &amp; Tommy Douglas at SOS Medicare</div>
+        <div class="tl-body">With inflation exceeding 10%, physicians' real incomes fell and extra-billing escalated sharply, jumping from under 10% to approximately <strong>20% in Ontario by 1979</strong>. The Saskatoon Agreement's compromise was now threatening universal accessibility. Federal Conservative Minister David Crombie invited <strong>Emmett Hall</strong> back to review Medicare. Hall's finding: extra-billing and user fees were creating a <strong>two-tiered system</strong> jeopardizing universal accessibility. He recommended eliminating both. At the SOS Medicare Conference, Tommy Douglas reminded Canadians that "Phase 2," shifting from treatment to prevention, remained unfinished.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="federal">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1982</span>
+          <span class="tl-tag">Federalism</span>
+        </div>
+        <div class="tl-title">Charter of Rights and Freedoms</div>
+        <div class="tl-body">The Charter enabled individuals and groups to use courts to hold governments accountable, introducing a new legal dynamic into health policy. It opened judicial pathways that had not previously existed in Medicare debates, though the most significant constitutional challenge to come (Chaoulli, 2005) would ultimately be decided on Quebec's provincial charter rather than the federal one.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="health">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1984</span>
+          <span class="tl-tag">Healthcare</span>
+        </div>
+        <div class="tl-title">Canada Health Act</div>
+        <div class="tl-body">Responding to Hall's recommendations, Parliament enshrined the <strong>five principles of Medicare</strong>: accessibility, portability, comprehensiveness, public administration, and universality. The Act penalized provinces allowing extra-billing and user fees, though enforcement proved inconsistent, with some provinces routinely violating these principles.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="health">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1986</span>
+          <span class="tl-tag">Healthcare</span>
+        </div>
+        <div class="tl-title">Ontario Doctors' Strike</div>
+        <div class="tl-body">When Ontario passed legislation banning extra-billing to comply with the Canada Health Act, the Ontario Medical Association led a <strong>25-day doctors' strike</strong>. Public support stayed firmly with the government, and the strike collapsed. Twenty-four years after Saskatchewan's doctors walked out over public insurance itself, Ontario's doctors walked out over the ban on extra-billing within it. Both strikes failed, but the pattern revealed a recurring dynamic: organized medicine resisting public constraints on physician autonomy, and losing when public opinion sided with universal access.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="pubhealth">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1986</span>
+          <span class="tl-tag">Public Health</span>
+        </div>
+        <div class="tl-title">The Epp Report - <em>Achieving Health for All</em></div>
+        <div class="tl-body">Federal Health Minister Jake Epp presented Canada's policy framework at the first International Conference on Health Promotion in Ottawa, the same conference that produced the Ottawa Charter. It identified three major challenges: <strong>reducing inequities</strong> between income groups, extending prevention, and enhancing people's capacity to cope. The Epp Report provided a domestic policy translation of the Charter's international vision, explicitly linking health outcomes to income, employment, education, and housing.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="pubhealth">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1986</span>
+          <span class="tl-tag">Public Health</span>
+        </div>
+        <div class="tl-title">Ottawa Charter for Health Promotion</div>
+        <div class="tl-body">The first International Conference on Health Promotion defined health promotion as "enabling people to increase control over, and improve, their health." Building on Lalonde and Alma-Ata, the Charter emphasized prerequisites for health (peace, shelter, education, food, income, social justice, and equity), shifting focus from individual behaviour to the <strong>social determinants of health</strong>.</div>
+      </div>
+    </div>
+
+    <div class="connector">Three simultaneous storylines pulled in different directions during this period. The public health revolution, from Lalonde (1974) through Alma-Ata (1978) to the Epp Report and Ottawa Charter (1986), demonstrated that social, economic, and environmental conditions shape health far more than medical treatment. Yet at the same time, the federal government was retreating fiscally through block funding (EPF, 1977), and the policy debate was consumed by the extra-billing fight: the CHA (1984) banned it, Ontario's doctors struck over it (1986), and the strike's failure showed that public opinion would defend universal access when tested. The deeper gap, however, was already visible: what the research said mattered most to health and what the policy debate actually focused on were diverging.</div>
+
+  </div>
+</section>
+
+<!-- ═══════════ ERA 4: NEOLIBERAL TURN ═══════════ -->
+<section class="era-section" id="era-4">
+  <div class="era-header">
+    <span class="era-dates">1980s - 1990s</span>
+    <span class="era-name">The Neoliberal Turn &amp; Austerity</span>
+  </div>
+  <p class="era-context">Beginning in the 1980s, a fundamental ideological shift reshaped the political landscape. Neoliberal policies emphasized market mechanisms, reduced government intervention, and free trade, reversing the Keynesian consensus that had built the welfare state. For Canada's healthcare system, this meant spending cuts, privatization pressures, and the weakening of the federal role in social policy.</p>
+
+  <svg class="era-illustration" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" stroke="#5C4A3A" stroke-width="1.2" stroke-linecap="round">
+      <!-- Globe -->
+      <circle cx="100" cy="48" r="32" fill="#5C4A3A" opacity="0.06" stroke="#5C4A3A"/>
+      <!-- Globe latitude lines -->
+      <ellipse cx="100" cy="48" rx="32" ry="10" stroke-width="0.6" opacity="0.3"/>
+      <ellipse cx="100" cy="48" rx="32" ry="22" stroke-width="0.6" opacity="0.3"/>
+      <!-- Globe longitude line -->
+      <ellipse cx="100" cy="48" rx="12" ry="32" stroke-width="0.6" opacity="0.3"/>
+      <!-- Arrows circling globe (trade/capital flows) -->
+      <path d="M60,35 Q50,20 75,18" stroke-width="1" opacity="0.5"/>
+      <polygon points="75,18 72,14 70,20" fill="#5C4A3A" opacity="0.4" stroke="none"/>
+      <path d="M140,62 Q150,78 125,78" stroke-width="1" opacity="0.5"/>
+      <polygon points="125,78 128,82 130,76" fill="#5C4A3A" opacity="0.4" stroke="none"/>
+      <!-- Scissors cutting safety net (austerity metaphor) -->
+      <line x1="55" y1="70" x2="68" y2="58" stroke-width="0.6" opacity="0.3" stroke-dasharray="2,2"/>
+      <line x1="132" y1="58" x2="145" y2="70" stroke-width="0.6" opacity="0.3" stroke-dasharray="2,2"/>
+      <!-- Label -->
+      <text x="100" y="96" text-anchor="middle" font-family="Lora,serif" font-size="5" fill="#5C4A3A" opacity="0.5" stroke="none">Neoliberalism &amp; Globalization</text>
+    </g>
+  </svg>
+
+  <div class="timeline-container">
+
+    <div class="tl-entry" data-track="welfare">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1980s-90s</span>
+          <span class="tl-tag">Welfare State</span>
+        </div>
+        <div class="tl-title">Rise of Neoliberalism &amp; Market Reforms</div>
+        <div class="tl-body">The liberal welfare states described earlier (Canada, US, UK, Ireland), with their residual structure and limited entitlements, proved particularly susceptible to neoliberal reforms. Unlike social democratic states (Sweden), whose comprehensive programs created strong political constituencies resistant to cuts, Canada's residual approach offered weaker resistance. The shift moved from welfare as social investment toward individual responsibility, user fees, and privatization.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="welfare">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1988–1994</span>
+          <span class="tl-tag">Welfare State</span>
+        </div>
+        <div class="tl-title">Free Trade: CUSFTA &amp; NAFTA</div>
+        <div class="tl-body">The Canada-US Free Trade Agreement (1988) and NAFTA (1994) phased out tariffs and created one of the world's largest trade blocs. The 1988 federal election became the "Free Trade Election"; more Canadians voted against it than for it, but the anti-free-trade vote split between Liberals and NDP. Together, these agreements <strong>constrained national governments' regulatory capacity</strong> and created pressures to harmonize standards downward. As Cerny argued, the interaction of financial markets and states imposed norms of the <strong>"competition state,"</strong> doing more to undermine the Keynesian welfare state than any other factor.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="federal">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1991-1996</span>
+          <span class="tl-tag">Federalism</span>
+        </div>
+        <div class="tl-title">Austerity: Governments Cut Health Spending</div>
+        <div class="tl-body">Facing fiscal deficits, governments cut health spending sharply. Social program spending, which reached <strong>18% of GDP in 1990</strong>, fell to 16.9% by 2007, the sharpest contraction of the postwar social safety net.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="federal">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1996</span>
+          <span class="tl-tag">Federalism</span>
+        </div>
+        <div class="tl-title">Canada Health and Social Transfer (CHST) - CAP Eliminated</div>
+        <div class="tl-body">EPF and CAP were replaced by a single block transfer. <strong>CAP's elimination removed conditions</strong> protecting social assistance recipients, including provisions against residency requirements. The CHST further reduced Ottawa's ability to enforce conditions on provincial spending, continuing the erosion of the federal role in both health and social policy.</div>
+      </div>
+    </div>
+
+    <div class="connector">The convergence of neoliberalism, trade liberalization (CUSFTA 1988, NAFTA 1994), and fiscal austerity in the 1990s fundamentally weakened the Canadian welfare state. This shift diminished the federal role, constrained democratic policy-making, and by extension weakened Medicare itself.</div>
+
+  </div>
+</section>
+
+<!-- ═══════════ ERA 5: REFORM DEBATES ═══════════ -->
+<section class="era-section" id="era-5">
+  <div class="era-header">
+    <span class="era-dates">1999 - 2006</span>
+    <span class="era-name">The Reform Debates &amp; Federalism Crisis</span>
+  </div>
+  <p class="era-context">By the late 1990s, years of cuts had created a sense of crisis in Canadian federalism, described as "almost dysfunctional." Governments attempted to renew the social union, while three major reform reports offered competing visions for Medicare's future: market-driven reform, mixed approaches, or recommitment to public universalism.</p>
+
+  <svg class="era-illustration" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" stroke="#5C4A3A" stroke-width="1.2" stroke-linecap="round">
+      <!-- Scale post -->
+      <line x1="100" y1="12" x2="100" y2="78"/>
+      <rect x="92" y="78" width="16" height="6" rx="1" fill="#5C4A3A" opacity="0.15" stroke="#5C4A3A" stroke-width="0.8"/>
+      <!-- Beam (tilted - imbalanced) -->
+      <line x1="58" y1="30" x2="142" y2="24"/>
+      <!-- Left pan - heavier (public) -->
+      <line x1="58" y1="30" x2="48" y2="52"/>
+      <line x1="58" y1="30" x2="68" y2="52"/>
+      <path d="M44,52 Q58,62 72,52" stroke-width="1"/>
+      <!-- Text in left pan -->
+      <text x="58" y="48" text-anchor="middle" font-family="Lora,serif" font-size="4.5" fill="#5C4A3A" opacity="0.4" stroke="none">Public</text>
+      <!-- Right pan - lighter (private) -->
+      <line x1="142" y1="24" x2="132" y2="44"/>
+      <line x1="142" y1="24" x2="152" y2="44"/>
+      <path d="M128,44 Q142,54 156,44" stroke-width="1"/>
+      <!-- Text in right pan -->
+      <text x="142" y="41" text-anchor="middle" font-family="Lora,serif" font-size="4.5" fill="#5C4A3A" opacity="0.4" stroke="none">Private</text>
+      <!-- Triangle fulcrum -->
+      <polygon points="96,12 104,12 100,6" fill="#5C4A3A" opacity="0.2" stroke="#5C4A3A" stroke-width="0.8"/>
+      <!-- Label -->
+      <text x="100" y="96" text-anchor="middle" font-family="Lora,serif" font-size="5" fill="#5C4A3A" opacity="0.5" stroke="none">Competing Reform Visions</text>
+    </g>
+  </svg>
+
+  <div class="timeline-container">
+
+    <div class="tl-entry" data-track="federal">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">1999</span>
+          <span class="tl-tag">Federalism</span>
+        </div>
+        <div class="tl-title">Social Union Framework Agreement (SUFA)</div>
+        <div class="tl-body">Signed by all governments except Quebec (which has never signed), SUFA aimed to renew Canadian social policy and strengthen government's role in social provision. But it <strong>lacked enforcement mechanisms</strong>, rarely penalized provinces for violating Medicare principles, and failed to articulate a clear policy vision. Most critically, SUFA's <strong>narrow focus on healthcare excluded broader policy areas</strong> such as income security, housing, and labour, that research shows matter more to population health than the healthcare system itself. This narrowness reflected the neoliberal shift that diminished the federal role and weakened the welfare state.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="reform">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">2001</span>
+          <span class="tl-tag">Reform</span>
+        </div>
+        <div class="tl-title">Mazankowski Report (Alberta)</div>
+        <div class="tl-body">The report proposed the most market-oriented vision of the three: decentralize to Regional Health Authorities (RHAs), create internal markets, shift from global to service-based hospital funding, and increase the private sector's role. Critics argued RHAs would become less publicly accountable. The UK's NHS had already tried similar internal market reforms in the 1990s with <strong>no evidence of improved efficiency</strong>, and the Mazankowski proposals risked importing the same problems.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="reform">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">2002</span>
+          <span class="tl-tag">Reform</span>
+        </div>
+        <div class="tl-title">Kirby Report (Senate Committee)</div>
+        <div class="tl-body">Senator Kirby's committee took a <strong>mixed approach</strong>: supportive of a strong federal role but open to user fees, expanded private insurance, and service-based funding. Critics argued the shift to service-based funding contradicted his support for the national system and would reduce public accountability.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="reform">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">2002</span>
+          <span class="tl-tag">Reform</span>
+        </div>
+        <div class="tl-title">Romanow Report - <em>Building on Values</em></div>
+        <div class="tl-body">Romanow's Commission represented the <strong>collectivist</strong> position: "The evidence has not been forthcoming" that market-based reforms improve healthcare. It rejected for-profit delivery of direct health services. International data supported this: Canada's single-payer directed only <strong>1.8% of health spending to administration</strong>, while the US devoted 17.7% of GDP to healthcare yet left 50 million uninsured. However, the report drew a problematic line between health and ancillary services; the labour movement argued laundry, food, and cleaning are also health services.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="federal">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">2003-2004</span>
+          <span class="tl-tag">Federalism</span>
+        </div>
+        <div class="tl-title">Health Accords &amp; CHT/CST Split</div>
+        <div class="tl-body">First Ministers signed health accords increasing spending on health human resources and drugs. The CHST was split into the <strong>Canada Health Transfer (CHT)</strong> and <strong>Canada Social Transfer (CST)</strong>. The 2004 "10-Year Plan to Strengthen Health Care" moved CHT toward equal per capita cash allocation by 2014-15.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="pubhealth">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">2003-2004</span>
+          <span class="tl-tag">Public Health</span>
+        </div>
+        <div class="tl-title">SARS Outbreak &amp; Creation of the Public Health Agency of Canada</div>
+        <div class="tl-body">The 2003 SARS outbreak, concentrated in Toronto, killed 44 Canadians and exposed critical weaknesses in <strong>public health infrastructure, surveillance, and coordination</strong> between federal and provincial authorities. The Naylor Report recommended a national public health agency, and in 2004 the federal government created the <strong>Public Health Agency of Canada (PHAC)</strong> with a Chief Public Health Officer. SARS demonstrated what the Ottawa Charter had argued conceptually: health systems need robust prevention and population health capacity, not just acute care. Yet the public health investment that followed PHAC's creation would be steadily eroded by subsequent austerity, a vulnerability COVID-19 would expose catastrophically seventeen years later.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="health">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">2005</span>
+          <span class="tl-tag">Healthcare</span>
+        </div>
+        <div class="tl-title">Chaoulli v. Quebec - Supreme Court Challenge</div>
+        <div class="tl-body">Chaoulli, backed by the CMA, won a <strong>Supreme Court</strong> case overturning Quebec's ban on private insurance for Medicare-covered services. The <strong>Quebec Charter of Human Rights and Freedoms</strong> provided the legal basis; the Court's majority grounded their decision in Quebec's charter rather than the Canadian Charter. The decision fuelled calls for two-tiered care; some saw it as Medicare's "death knell."</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="health">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">2006</span>
+          <span class="tl-tag">Healthcare</span>
+        </div>
+        <div class="tl-title">CMA Elects Dr. Brian Day - Privatization Push</div>
+        <div class="tl-body">The CMA elected Dr. Brian Day, who launched a four-year public campaign for extra-billing and for-profit delivery. This split the profession: <strong>Canadian Doctors for Medicare</strong> formed in response. By 2009, pro-Medicare physician Jeffrey Turnbull was elected CMA presidential candidate, signalling pushback within medicine itself.</div>
+      </div>
+    </div>
+
+    <div class="connector">The three reform reports (Mazankowski, Kirby, Romanow) reveal a core tension: expanded private delivery and market mechanisms on one end, recommitment to public universalism on the other. But the debate did not remain theoretical. The Chaoulli decision opened a legal door to private insurance that the reports had only debated in principle, and Dr. Brian Day's election as CMA president mobilized the profession's private-delivery wing into a sustained public campaign. The formation of Canadian Doctors for Medicare in response showed the medical profession itself was now a battleground for the public-private divide.</div>
+
+  </div>
+</section>
+
+<!-- ═══════════ ERA 6: CONTEMPORARY ═══════════ -->
+<section class="era-section" id="era-6">
+  <div class="era-header">
+    <span class="era-dates">2007 - Present</span>
+    <span class="era-name">Ongoing Tensions &amp; Unfinished Business</span>
+  </div>
+  <p class="era-context">Federal-provincial fiscal restructuring under the Harper government marked a sharp departure from collaborative federalism. The fundamental tensions remain: expanding coverage vs. fiscal constraints, public vs. private, federal vs. provincial, all within a globalized economy that constrains national policy-making capacity.</p>
+
+  <svg class="era-illustration" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" stroke="#5C4A3A" stroke-width="1.2" stroke-linecap="round">
+      <!-- Left bridge section (built) -->
+      <rect x="30" y="55" width="16" height="30" fill="#5C4A3A" opacity="0.1" stroke="#5C4A3A"/>
+      <rect x="68" y="40" width="16" height="45" fill="#5C4A3A" opacity="0.1" stroke="#5C4A3A"/>
+      <!-- Bridge deck left -->
+      <line x1="26" y1="55" x2="88" y2="40" stroke-width="1.5"/>
+      <line x1="26" y1="58" x2="88" y2="43" stroke-width="0.6" opacity="0.4"/>
+      <!-- Arch left -->
+      <path d="M38,55 Q54,32 76,40" stroke-width="0.8" opacity="0.4"/>
+      <!-- Gap - unfinished section (dashed) -->
+      <line x1="88" y1="40" x2="130" y2="34" stroke-width="1.5" stroke-dasharray="4,4" opacity="0.35"/>
+      <!-- Right abutment (planned but unbuilt) -->
+      <rect x="130" y="34" width="16" height="51" fill="#5C4A3A" opacity="0.04" stroke="#5C4A3A" stroke-dasharray="3,3" stroke-width="0.8"/>
+      <rect x="155" y="50" width="16" height="35" fill="#5C4A3A" opacity="0.04" stroke="#5C4A3A" stroke-dasharray="3,3" stroke-width="0.8"/>
+      <!-- Ground/water -->
+      <line x1="20" y1="85" x2="180" y2="85" stroke-width="0.8"/>
+      <path d="M25,88 Q40,86 55,88 Q70,90 85,88 Q100,86 115,88 Q130,90 145,88 Q160,86 175,88" stroke-width="0.5" opacity="0.25"/>
+      <!-- Question mark over gap -->
+      <text x="112" y="26" text-anchor="middle" font-family="Lora,serif" font-size="12" fill="#5C4A3A" opacity="0.2" stroke="none">?</text>
+      <!-- Label -->
+      <text x="100" y="98" text-anchor="middle" font-family="Lora,serif" font-size="5" fill="#5C4A3A" opacity="0.5" stroke="none">Unfinished Business</text>
+    </g>
+  </svg>
+
+  <div class="timeline-container">
+
+    <div class="tl-entry" data-track="federal">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">2007-2011</span>
+          <span class="tl-tag">Federalism</span>
+        </div>
+        <div class="tl-title">Harper-Era Restructuring of Federal Transfers</div>
+        <div class="tl-body">Federal transfer restructuring under Harper marked a sharp departure from collaborative federalism. CHT would grow at 6% annually until 2016-17, then shift to GDP-linked growth with a 3% floor. The Health Council of Canada's CEO warned this would effectively <strong>decrease funding</strong>, a decision that blindsided provinces and signalled Ottawa's retreat from its fiscal role in health policy. When the 2004 Health Accord expired in 2014 with no successor agreement, Canada was left without any formal intergovernmental framework governing its health system for the first time since Medicare's creation.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="health">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">2015</span>
+          <span class="tl-tag">Healthcare</span>
+        </div>
+        <div class="tl-title">Truth &amp; Reconciliation Commission - Health-Related Calls to Action</div>
+        <div class="tl-body">The TRC's final report documented the devastating health legacy of residential schools and issued 94 Calls to Action. Several directly addressed health: closing the gap in health outcomes between Indigenous and non-Indigenous Canadians, increasing Indigenous health professionals, recognizing Indigenous healing practices, and establishing measurable goals for <strong>reducing disparities in chronic disease, infant mortality, and mental health</strong>. The Calls drew a direct line from the residential school system and the parallel federal jurisdiction over Indigenous health (both established at Confederation) to contemporary health inequities, reframing these as policy failures rooted in colonialism rather than inevitable conditions.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="pubhealth">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">2020-2023</span>
+          <span class="tl-tag">Public Health</span>
+        </div>
+        <div class="tl-title">COVID-19 Pandemic &amp; Health System Crisis</div>
+        <div class="tl-body">The pandemic exposed every tension the timeline traces. Decades of austerity had eroded <strong>public health capacity and hospital surge capacity</strong>. Federal-provincial jurisdiction disputes complicated vaccine rollout and public health orders. Long-term care, overwhelmingly privatized in many provinces, saw devastating mortality rates, raising renewed questions about for-profit delivery in essential health services. COVID-19 also deepened health inequities along lines of income, race, and housing, illustrating in real time what the social determinants literature had argued for decades.</div>
+      </div>
+    </div>
+
+    <div class="tl-entry" data-track="health">
+      <div class="tl-card">
+        <div class="tl-top">
+          <span class="tl-year">2023-2024</span>
+          <span class="tl-tag">Healthcare</span>
+        </div>
+        <div class="tl-title">Canada Dental Care Plan &amp; Pharmacare Act</div>
+        <div class="tl-body">The federal <strong>Canadian Dental Care Plan (CDCP)</strong>, phased in from 2023, began providing dental coverage to uninsured Canadians, starting with seniors and expanding to lower-income families. In 2024, the federal government passed the <strong>Pharmacare Act</strong>, establishing a framework for universal single-payer coverage of certain prescription drugs, beginning with diabetes medications and contraceptives. Together, these marked the first concrete expansions of publicly funded health coverage since the original Medical Care Act, and partial steps toward the "Phase 2" that Douglas and Hall had envisioned decades earlier. Both remain incomplete: provincial implementation of pharmacare and the question of comprehensive versus targeted coverage are contested, and the dental plan's eligibility criteria limit its universality.</div>
+      </div>
+    </div>
+
+    <div class="connector">The contemporary period reveals that every unresolved tension in this timeline has resurfaced. Decades of austerity hollowed out public health capacity: SARS exposed it in 2003 and COVID-19 confirmed it catastrophically. Colonial health structures persisted for over a century, and the TRC named them as policy failures, not inevitabilities. Douglas's "Phase 2" expansion began sixty years late and in partial form with the CDCP and 2024 Pharmacare Act. The question that runs through the entire timeline remains open: will Canada treat healthcare as a public good shaped by social conditions, or as a market commodity constrained by global capital?</div>
+
+  </div>
+</section>
+
+<!-- ═══════════ KEY TENSIONS ═══════════ -->
+<section class="tensions-section">
+  <h2 class="tensions-title">Enduring Tensions in Canadian Health Policy</h2>
+  <p class="tensions-sub">Moving beyond the chronological timeline, these cross-cutting themes run through the entire narrative and remain unresolved.</p>
+  <div class="tensions-grid">
+    <div class="tension-card">
+      <h3>Federal vs. Provincial</h3>
+      <p>Constitutional ambiguity over health jurisdiction has driven intergovernmental conflict since 1867. Evolving fiscal transfers, from 50:50 cost-sharing to EPF block funding to the CHST to the CHT/CST split, have steadily shifted financial risk to provinces while weakening Ottawa's ability to enforce national standards. Who funds, controls, and enforces health policy remains unresolved.</p>
+    </div>
+    <div class="tension-card">
+      <h3>Public vs. Private</h3>
+      <p>From the 1962 doctors' strike through the extra-billing crisis, Chaoulli, and Brian Day's campaign, the boundary between public and private provision has been contested. Efficiency arguments have consistently been used to justify expanded private delivery, but international evidence shows for-profit systems produce higher administrative costs without better outcomes. The gap between the evidence and the persistence of market proposals remains one of the defining features of this debate.</p>
+    </div>
+    <div class="tension-card">
+      <h3>Healthcare System vs. Social Determinants</h3>
+      <p>The Lalonde Report, Alma-Ata Declaration, Epp Report, and Ottawa Charter established that income, housing, education, and employment shape health far more than medical treatment. Yet federal-provincial policy debate has remained fixated on the healthcare system, a narrowness that reflects both political incentives and the neoliberal contraction of the policy imagination.</p>
+    </div>
+    <div class="tension-card">
+      <h3>Welfare State Expansion vs. Neoliberal Constraint</h3>
+      <p>The postwar Keynesian consensus built Medicare; the neoliberal shift since the 1980s has constrained it. Douglas and Hall envisioned expanding coverage to dental care, pharmacare, and home care, but fiscal austerity, declining federal transfers, and trade liberalization have stalled that vision. Globalization further limits national governments' policy capacity, raising the question of whether democratic states can still shape their own health systems.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer>
+  <p>HLTH 305: Fundamentals of Health Policy · Winter 2026 · Assignment 2: Creative Historical Timeline</p>
+</footer>
+
+<!-- ═══════════ INTERACTIVE SCRIPT ═══════════ -->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+
+    /* ── TRACK FILTER (smooth transitions) ── */
+    const trackBtns = document.querySelectorAll('.track-btn');
+    const entries = document.querySelectorAll('.tl-entry');
+    const connectors = document.querySelectorAll('.connector');
+
+    trackBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        trackBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.getAttribute('data-filter');
+
+        entries.forEach(entry => {
+          if (filter === 'all' || entry.getAttribute('data-track') === filter) {
+            entry.classList.remove('hidden');
+          } else {
+            entry.classList.add('hidden');
+          }
+        });
+
+        connectors.forEach(c => {
+          if (filter === 'all') {
+            c.classList.remove('filter-hidden');
+          } else {
+            c.classList.add('filter-hidden');
+          }
+        });
+      });
+    });
+
+    /* ── SCROLL REVEAL ── */
+    const revealObserver = new IntersectionObserver((items) => {
+      items.forEach(item => {
+        if (item.isIntersecting) {
+          item.target.classList.add('revealed');
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+    entries.forEach(entry => revealObserver.observe(entry));
+    connectors.forEach(conn => revealObserver.observe(conn));
+
+    /* ── ERA INDICATOR ── */
+    const eraSections = document.querySelectorAll('.era-section');
+    const indicator = document.getElementById('era-indicator');
+    const totalEras = eraSections.length;
+
+    const eraNames = [];
+    eraSections.forEach(section => {
+      const dates = section.querySelector('.era-dates');
+      eraNames.push(dates ? dates.textContent.trim() : '');
+    });
+
+    const eraObserver = new IntersectionObserver((items) => {
+      items.forEach(item => {
+        if (item.isIntersecting) {
+          const idx = Array.from(eraSections).indexOf(item.target);
+          if (idx !== -1) {
+            indicator.textContent = eraNames[idx] + '  ·  Era ' + (idx + 1) + ' of ' + totalEras;
+            indicator.classList.add('visible');
+          }
+        }
+      });
+    }, { threshold: 0, rootMargin: '-80px 0px -65% 0px' });
+
+    eraSections.forEach(section => eraObserver.observe(section));
+
+    /* Hide indicator when in hero */
+    const hero = document.querySelector('.hero');
+    const heroObserver = new IntersectionObserver((items) => {
+      items.forEach(item => {
+        if (item.isIntersecting) {
+          indicator.classList.remove('visible');
+        }
+      });
+    }, { threshold: 0.3 });
+
+    heroObserver.observe(hero);
+  });
+</script>
+
+</body>
+</html>
